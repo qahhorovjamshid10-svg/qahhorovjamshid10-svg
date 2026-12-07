@@ -19,6 +19,18 @@ A bilingual portfolio in Uzbek and English, with a detailed look at the CELLIX i
 
 `Next.js` · `React` · `TypeScript` · `Tailwind CSS`
 
+### ObhavoGo
+
+A weather dashboard for checking local conditions and forecasts.
+
+**[Open ObhavoGo](https://obhavogo.vercel.app/)**
+
+### MyPCstore
+
+An e-commerce storefront for computers and gaming gear.
+
+**[Browse MyPCstore](https://pc-e-store-three.vercel.app/)**
+
 ## O‘zbekcha
 
-Men React, Next.js va TypeScript yordamida mobil qurilmalarga mos veb-ilovalar va brauzer o‘yinlari yarataman. Yuqoridagi havolalar orqali loyihalarimning kodini ko‘rishingiz mumkin.
+Men React, Next.js va TypeScript yordamida mobil qurilmalarga mos veb-ilovalar va brauzer o‘yinlari yarataman. Yuqorida loyihalarimning jonli demolari va ochiq kodiga havolalar bor.
