@@ -3,11 +3,13 @@
 
 ## Selected work
 
-### [CELLIX](https://github.com/qahhorovjamshid10-svg/cellix)
+### CELLIX
 
 A 2D browser roguelite. Build a loadout from mutation cards, survive waves of enemies, and compete on the leaderboard.
 
-[![CELLIX Command Hub design preview](https://raw.githubusercontent.com/qahhorovjamshid10-svg/portfolio/main/public/images/projects/cellix-hub.svg)](https://github.com/qahhorovjamshid10-svg/cellix)
+**[Play CELLIX](https://cellix.vercel.app/)** · [Source code](https://github.com/qahhorovjamshid10-svg/cellix)
+
+[![CELLIX Command Hub design preview](https://raw.githubusercontent.com/qahhorovjamshid10-svg/portfolio/main/public/images/projects/cellix-hub.svg)](https://cellix.vercel.app/)
 
 `Next.js` · `TypeScript` · `Phaser` · `Tailwind CSS`
 
